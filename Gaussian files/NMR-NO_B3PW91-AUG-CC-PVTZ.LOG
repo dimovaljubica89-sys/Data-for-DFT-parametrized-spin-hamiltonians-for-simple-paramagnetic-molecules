@@ -1,0 +1,459 @@
+ Entering Link 1 = C:\G09W\l1.exe PID=      1884.
+  
+ Copyright (c) 1988,1990,1992,1993,1995,1998,2003,2009,2013,
+            Gaussian, Inc.  All Rights Reserved.
+  
+ This is part of the Gaussian(R) 09 program.  It is based on
+ the Gaussian(R) 03 system (copyright 2003, Gaussian, Inc.),
+ the Gaussian(R) 98 system (copyright 1998, Gaussian, Inc.),
+ the Gaussian(R) 94 system (copyright 1995, Gaussian, Inc.),
+ the Gaussian 92(TM) system (copyright 1992, Gaussian, Inc.),
+ the Gaussian 90(TM) system (copyright 1990, Gaussian, Inc.),
+ the Gaussian 88(TM) system (copyright 1988, Gaussian, Inc.),
+ the Gaussian 86(TM) system (copyright 1986, Carnegie Mellon
+ University), and the Gaussian 82(TM) system (copyright 1983,
+ Carnegie Mellon University). Gaussian is a federally registered
+ trademark of Gaussian, Inc.
+  
+ This software contains proprietary and confidential information,
+ including trade secrets, belonging to Gaussian, Inc.
+  
+ This software is provided under written license and may be
+ used, copied, transmitted, or stored only in accord with that
+ written license.
+  
+ The following legend is applicable only to US Government
+ contracts under FAR:
+  
+                    RESTRICTED RIGHTS LEGEND
+  
+ Use, reproduction and disclosure by the US Government is
+ subject to restrictions as set forth in subparagraphs (a)
+ and (c) of the Commercial Computer Software - Restricted
+ Rights clause in FAR 52.227-19.
+  
+ Gaussian, Inc.
+ 340 Quinnipiac St., Bldg. 40, Wallingford CT 06492
+  
+  
+ ---------------------------------------------------------------
+ Warning -- This program may not be used in any manner that
+ competes with the business of Gaussian, Inc. or will provide
+ assistance to any competitor of Gaussian, Inc.  The licensee
+ of this program is prohibited from giving any competitor of
+ Gaussian, Inc. access to this program.  By using this program,
+ the user acknowledges that Gaussian, Inc. is engaged in the
+ business of creating and licensing software in the field of
+ computational chemistry and represents and warrants to the
+ licensee that it is not a competitor of Gaussian, Inc. and that
+ it will not use this program in any manner prohibited above.
+ ---------------------------------------------------------------
+  
+
+ Cite this work as:
+ Gaussian 09, Revision D.01,
+ M. J. Frisch, G. W. Trucks, H. B. Schlegel, G. E. Scuseria, 
+ M. A. Robb, J. R. Cheeseman, G. Scalmani, V. Barone, B. Mennucci, 
+ G. A. Petersson, H. Nakatsuji, M. Caricato, X. Li, H. P. Hratchian, 
+ A. F. Izmaylov, J. Bloino, G. Zheng, J. L. Sonnenberg, M. Hada, 
+ M. Ehara, K. Toyota, R. Fukuda, J. Hasegawa, M. Ishida, T. Nakajima, 
+ Y. Honda, O. Kitao, H. Nakai, T. Vreven, J. A. Montgomery, Jr., 
+ J. E. Peralta, F. Ogliaro, M. Bearpark, J. J. Heyd, E. Brothers, 
+ K. N. Kudin, V. N. Staroverov, T. Keith, R. Kobayashi, J. Normand, 
+ K. Raghavachari, A. Rendell, J. C. Burant, S. S. Iyengar, J. Tomasi, 
+ M. Cossi, N. Rega, J. M. Millam, M. Klene, J. E. Knox, J. B. Cross, 
+ V. Bakken, C. Adamo, J. Jaramillo, R. Gomperts, R. E. Stratmann, 
+ O. Yazyev, A. J. Austin, R. Cammi, C. Pomelli, J. W. Ochterski, 
+ R. L. Martin, K. Morokuma, V. G. Zakrzewski, G. A. Voth, 
+ P. Salvador, J. J. Dannenberg, S. Dapprich, A. D. Daniels, 
+ O. Farkas, J. B. Foresman, J. V. Ortiz, J. Cioslowski, 
+ and D. J. Fox, Gaussian, Inc., Wallingford CT, 2013.
+ 
+ ******************************************
+ Gaussian 09:  IA32W-G09RevD.01 24-Apr-2013
+                05-Sep-2024 
+ ******************************************
+ %chk=C:\G09W\CSPM 2024\NO\NMR-NO_B3PW91-AUG-CC-PVTZ.chk
+ -----------------------------------------------------------
+ # nmr=(giao,spinspin) ub3pw91/aug-cc-pvtz geom=connectivity
+ -----------------------------------------------------------
+ 1/38=1,57=2/1;
+ 2/12=2,17=6,18=5,40=1/2;
+ 3/5=16,6=1,7=10,11=2,16=1,25=1,30=1,74=-6,116=2/1,2,8,3;
+ 4//1;
+ 5/5=2,38=5/2;
+ 8/6=1,10=90,11=11/1;
+ 10/13=100,45=16,47=1/2;
+ 6/7=2,8=2,9=2,10=2,28=1/1;
+ 99/9=1/99;
+ -------------------------
+ NMR-NO_B3PW91-AUG-CC-PVTZ
+ -------------------------
+ Symbolic Z-matrix:
+ Charge =  0 Multiplicity = 2
+ N                     0.        0.       -0.61386 
+ O                     0.        0.        0.53713 
+ 
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          7           0        0.000000    0.000000   -0.613858
+      2          8           0        0.000000    0.000000    0.537126
+ ---------------------------------------------------------------------
+ Stoichiometry    NO(2)
+ Framework group  C*V[C*(NO)]
+ Deg. of freedom     1
+ Full point group                 C*V     NOp   4
+ Largest Abelian subgroup         C2V     NOp   4
+ Largest concise Abelian subgroup C1      NOp   1
+                         Standard orientation:                         
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          7           0        0.000000    0.000000   -0.613858
+      2          8           0        0.000000    0.000000    0.537126
+ ---------------------------------------------------------------------
+ Rotational constants (GHZ):      0.0000000     51.0934901     51.0934901
+ Standard basis: Aug-CC-pVTZ (5D, 7F)
+ There are    48 symmetry adapted cartesian basis functions of A1  symmetry.
+ There are    10 symmetry adapted cartesian basis functions of A2  symmetry.
+ There are    26 symmetry adapted cartesian basis functions of B1  symmetry.
+ There are    26 symmetry adapted cartesian basis functions of B2  symmetry.
+ There are    38 symmetry adapted basis functions of A1  symmetry.
+ There are    10 symmetry adapted basis functions of A2  symmetry.
+ There are    22 symmetry adapted basis functions of B1  symmetry.
+ There are    22 symmetry adapted basis functions of B2  symmetry.
+    92 basis functions,   144 primitive gaussians,   110 cartesian basis functions
+     8 alpha electrons        7 beta electrons
+       nuclear repulsion energy        25.7466027334 Hartrees.
+ NAtoms=    2 NActive=    2 NUniq=    2 SFac= 1.00D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    262144 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned on.
+ One-electron integrals computed using PRISM.
+ NBasis=    92 RedAO= T EigKep=  5.82D-04  NBF=    38    10    22    22
+ NBsUse=    92 1.00D-06 EigRej= -1.00D+00 NBFU=    38    10    22    22
+ ExpMin= 4.91D-02 ExpMax= 1.53D+04 ExpMxC= 5.22D+02 IAcc=2 IRadAn=         4 AccDes= 0.00D+00
+ Harris functional with IExCor=  408 and IRadAn=       4 diagonalized for initial guess.
+ HarFok:  IExCor=  408 AccDes= 0.00D+00 IRadAn=         4 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=     500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Petite list used in FoFCou.
+ Initial guess orbital symmetries:
+ Alpha Orbitals:
+       Occupied  (SG) (SG) (SG) (SG) (PI) (PI) (SG) (PI)
+       Virtual   (PI) (SG) (SG) (PI) (PI) (SG) (PI) (PI) (SG) (DLTA)
+                 (DLTA) (SG) (PI) (PI) (SG) (PI) (PI) (SG) (DLTA)
+                 (DLTA) (SG) (PI) (PI) (SG) (PI) (PI) (SG) (DLTA)
+                 (DLTA) (PHI) (PHI) (PI) (PI) (DLTA) (DLTA) (SG)
+                 (SG) (PI) (PI) (DLTA) (DLTA) (PHI) (PHI) (SG)
+                 (PI) (PI) (PI) (PI) (DLTA) (DLTA) (SG) (SG) (PI)
+                 (PI) (SG) (PI) (PI) (DLTA) (DLTA) (PHI) (PHI)
+                 (SG) (PI) (PI) (SG) (DLTA) (DLTA) (SG) (PI) (PI)
+                 (PHI) (PHI) (DLTA) (DLTA) (DLTA) (DLTA) (PI) (PI)
+                 (SG) (PI) (PI) (SG) (SG) (SG)
+ Beta  Orbitals:
+       Occupied  (SG) (SG) (SG) (SG) (PI) (PI) (SG)
+       Virtual   (PI) (PI) (SG) (SG) (PI) (PI) (SG) (PI) (PI) (SG)
+                 (DLTA) (DLTA) (SG) (PI) (PI) (SG) (PI) (PI) (SG)
+                 (DLTA) (DLTA) (SG) (PI) (PI) (SG) (PI) (PI) (SG)
+                 (DLTA) (DLTA) (PHI) (PHI) (PI) (PI) (DLTA) (DLTA)
+                 (SG) (SG) (PI) (PI) (DLTA) (DLTA) (PHI) (PHI)
+                 (SG) (PI) (PI) (PI) (PI) (DLTA) (DLTA) (SG) (SG)
+                 (PI) (PI) (SG) (PI) (PI) (DLTA) (DLTA) (PHI) (PHI)
+                 (SG) (PI) (PI) (SG) (DLTA) (DLTA) (SG) (PI) (PI)
+                 (PHI) (PHI) (DLTA) (DLTA) (DLTA) (DLTA) (PI) (PI)
+                 (SG) (PI) (PI) (SG) (SG) (SG)
+ Initial guess <Sx>= 0.0000 <Sy>= 0.0000 <Sz>= 0.5000 <S**2>= 0.7500 S= 0.5000
+ Keep R1 and R2 ints in memory in symmetry-blocked form, NReq=11553735.
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ SCF Done:  E(UB3PW91) =  -129.888482447     A.U. after   11 cycles
+            NFock= 11  Conv=0.81D-08     -V/T= 2.0058
+ <Sx>= 0.0000 <Sy>= 0.0000 <Sz>= 0.5000 <S**2>= 0.7534 S= 0.5017
+ <L.S>= 0.000000000000E+00
+ Annihilation of the first spin contaminant:
+ S**2 before annihilation     0.7534,   after     0.7500
+ DoSCS=F DFT=T ScalE2(SS,OS)=  1.000000  1.000000
+ Range of M.O.s used for correlation:     1    92
+ NBasis=    92 NAE=     8 NBE=     7 NFC=     0 NFV=     0
+ NROrb=     92 NOA=     8 NOB=     7 NVA=    84 NVB=    85
+
+ **** Warning!!: The largest alpha MO coefficient is  0.16999330D+02
+
+
+ **** Warning!!: The largest beta MO coefficient is  0.17088266D+02
+
+          IDoAtm=11
+          Differentiating once with respect to magnetic field using GIAOs.
+          Differentiating once with respect to nuclear magnetic moments.
+          Differentiating once with respect to Fermi-contact and electric field gradient.
+          Electric field/nuclear overlap derivatives assumed to be zero.
+ Keep R1, R2, and R3 ints in memory in symmetry-blocked form, NReq=12660307.
+ FoFJK:  IHMeth= 1 ICntrl=    6127 DoSepK=F KAlg= 0 I1Cent=   0 FoldK=F
+ IRaf=         1 NMat=   1 IRICut=       1 DoRegI=T DoRafI=F ISym2E= 0.
+          There are     9 degrees of freedom in the 1st order CPHF.  IDoFFX=0 NUNeed=     9.
+      9 vectors produced by pass  0 Test12= 1.41D-18 1.11D-10 XBig12= 8.86D+01 4.56D+00.
+ AX will form     9 AO Fock derivatives at one time.
+      9 vectors produced by pass  1 Test12= 1.41D-18 1.11D-10 XBig12= 2.11D-01 2.00D-01.
+      9 vectors produced by pass  2 Test12= 1.41D-18 1.11D-10 XBig12= 1.18D-03 1.94D-02.
+      9 vectors produced by pass  3 Test12= 1.41D-18 1.11D-10 XBig12= 3.99D-06 1.03D-03.
+      9 vectors produced by pass  4 Test12= 1.41D-18 1.11D-10 XBig12= 9.38D-09 3.71D-05.
+      9 vectors produced by pass  5 Test12= 1.41D-18 1.11D-10 XBig12= 3.37D-12 6.11D-07.
+      9 vectors produced by pass  6 Test12= 1.41D-18 1.11D-10 XBig12= 1.53D-15 1.09D-08.
+      2 vectors produced by pass  7 Test12= 1.41D-18 1.11D-10 XBig12= 5.13D-19 1.86D-10.
+ InvSVY:  IOpt=1 It=  1 EMax= 7.11D-15
+ Solved reduced A of dimension    65 with     9 vectors.
+ Calculating GIAO nuclear magnetic shielding tensors.
+ SCF GIAO Magnetic shielding tensor (ppm):
+      1  N    Isotropic = -4260.0443   Anisotropy =  6287.7332
+   XX=   -68.2221   YX=     0.0000   ZX=     0.0000
+   XY=     0.0000   YY=  -441.3794   ZY=     0.0000
+   XZ=     0.0000   YZ=     0.0000   ZZ=-12270.5313
+   Eigenvalues:-12270.5313  -441.3794   -68.2221
+      2  O    Isotropic = -4514.0081   Anisotropy =  6756.1747
+   XX=    -9.8916   YX=     0.0000   ZX=     0.0000
+   XY=     0.0000   YY=  -585.2073   ZY=     0.0000
+   XZ=     0.0000   YZ=     0.0000   ZZ=-12946.9254
+   Eigenvalues:-12946.9254  -585.2073    -9.8916
+ g value of the free electron [g_e]: 0.20023193D+01
+ relativistic mass correction [g_RMC]:-0.28934312D-03
+ diamagnetic correction to g tensor [g_DC]:
+   XX= 0.74700221D-04   YX= 0.00000000D+00   ZX= 0.00000000D+00
+   XY= 0.00000000D+00   YY= 0.41773313D-04   ZY= 0.00000000D+00
+   XZ= 0.00000000D+00   YZ= 0.00000000D+00   ZZ= 0.13015982D-03
+ orbital Zeeman and spin-orbit coupling contribution to g tensor [g_OZ/SOC]:
+   XX= 0.34932255D-02   YX= 0.14179240D-15   ZX=-0.60647871D-15
+   XY=-0.10368983D-15   YY=-0.19785349D-03   ZY= 0.70275131D-15
+   XZ= 0.62993669D-14   YZ= 0.24026959D-15   ZZ=-0.13215438D+00
+ g tensor [g = g_e + g_RMC + g_DC + g_OZ/SOC]:
+   XX= 0.20055979D+01   YX= 0.14179240D-15   ZX=-0.60647871D-15
+   XY=-0.10368983D-15   YY= 0.20018739D+01   ZY= 0.70275131D-15
+   XZ= 0.62993669D-14   YZ= 0.24026959D-15   ZZ= 0.18700057D+01
+ g shifts relative to the free electron (ppm):
+   xx=      -132313.6   yy=         -445.4   zz=         3278.6
+          There are    14 degrees of freedom in the 1st order CPHF.  IDoFFX=0 NUNeed=    14.
+     12 vectors produced by pass  0 Test12= 9.05D-19 7.14D-11 XBig12= 1.49D+02 1.14D+01.
+     12 vectors produced by pass  1 Test12= 9.05D-19 7.14D-11 XBig12= 2.64D+00 7.62D-01.
+     12 vectors produced by pass  2 Test12= 9.05D-19 7.14D-11 XBig12= 2.14D-01 1.68D-01.
+     12 vectors produced by pass  3 Test12= 9.05D-19 7.14D-11 XBig12= 2.37D-03 1.01D-02.
+     12 vectors produced by pass  4 Test12= 9.05D-19 7.14D-11 XBig12= 1.94D-05 9.77D-04.
+     12 vectors produced by pass  5 Test12= 9.05D-19 7.14D-11 XBig12= 9.08D-08 7.07D-05.
+     12 vectors produced by pass  6 Test12= 9.05D-19 7.14D-11 XBig12= 2.50D-10 8.94D-06.
+     12 vectors produced by pass  7 Test12= 9.05D-19 7.14D-11 XBig12= 8.43D-13 3.42D-07.
+     12 vectors produced by pass  8 Test12= 9.05D-19 7.14D-11 XBig12= 1.73D-15 1.46D-08.
+      5 vectors produced by pass  9 Test12= 9.05D-19 7.14D-11 XBig12= 1.31D-17 1.17D-09.
+ InvSVY:  IOpt=1 It=  1 EMax= 1.69D-11
+ Solved reduced A of dimension   113 with    14 vectors.
+ There are a total of       16238 grid points.
+ ElSum from          density=       30.0000060926
+ Fermi Contact (FC) contribution to K (Hz):
+                1             2 
+      1  0.000000D+00
+      2 -0.576788D+02  0.000000D+00
+ Fermi Contact (FC) contribution to J (Hz):
+                1             2 
+      1  0.000000D+00
+      2  0.176415D+02  0.000000D+00
+ Spin-dipolar (SD) contribution to K (Hz):
+                1             2 
+      1  0.000000D+00
+      2 -0.715116D+06  0.000000D+00
+ Spin-dipolar (SD) contribution to J (Hz):
+                1             2 
+      1  0.000000D+00
+      2  0.218723D+06  0.000000D+00
+ Paramagnetic spin-orbit (PSO) contribution to K (Hz):
+                1             2 
+      1  0.000000D+00
+      2 -0.523432D+03  0.000000D+00
+ Paramagnetic spin-orbit (PSO) contribution to J (Hz):
+                1             2 
+      1  0.000000D+00
+      2  0.160095D+03  0.000000D+00
+ Diamagnetic spin-orbit (DSO) contribution to K (Hz):
+                1             2 
+      1  0.000000D+00
+      2 -0.445765D-01  0.000000D+00
+ Diamagnetic spin-orbit (DSO) contribution to J (Hz):
+                1             2 
+      1  0.000000D+00
+      2  0.136340D-01  0.000000D+00
+ Total nuclear spin-spin coupling K (Hz): 
+                1             2 
+      1  0.000000D+00
+      2 -0.715698D+06  0.000000D+00
+ Total nuclear spin-spin coupling J (Hz): 
+                1             2 
+      1  0.000000D+00
+      2  0.218901D+06  0.000000D+00
+ End of Minotr F.D. properties file   721 does not exist.
+ End of Minotr F.D. properties file   722 does not exist.
+ End of Minotr F.D. properties file   788 does not exist.
+
+ **********************************************************************
+
+            Population analysis using the SCF density.
+
+ **********************************************************************
+
+ Orbital symmetries:
+ Alpha Orbitals:
+       Occupied  (SG) (SG) (SG) (SG) (PI) (PI) (SG) (PI)
+       Virtual   (PI) (SG) (SG) (PI) (PI) (SG) (PI) (PI) (SG) (?A)
+                 (?A) (?A) (PI) (PI) (SG) (PI) (PI) (SG) (DLTA)
+                 (DLTA) (PI) (PI) (SG) (SG) (PI) (PI) (?B) (?B)
+                 (?B) (PHI) (PHI) (PI) (PI) (DLTA) (DLTA) (SG)
+                 (SG) (PI) (PI) (PHI) (PHI) (DLTA) (DLTA) (SG)
+                 (PI) (PI) (PI) (PI) (?C) (?C) (?C) (SG) (PI) (PI)
+                 (SG) (PI) (PI) (PHI) (PHI) (DLTA) (DLTA) (?D)
+                 (?D) (?D) (PI) (PI) (?D) (SG) (PI) (PI) (PHI)
+                 (PHI) (DLTA) (DLTA) (DLTA) (DLTA) (PI) (PI) (PI)
+                 (PI) (SG) (SG) (SG) (SG)
+ Beta  Orbitals:
+       Occupied  (SG) (SG) (SG) (SG) (PI) (PI) (SG)
+       Virtual   (PI) (PI) (SG) (SG) (PI) (PI) (SG) (PI) (PI) (?A)
+                 (?A) (?A) (?A) (PI) (PI) (SG) (PI) (PI) (?B) (?B)
+                 (?B) (PI) (SG) (PI) (SG) (PI) (PI) (?C) (?C) (?C)
+                 (PHI) (PHI) (PI) (PI) (?C) (?C) (?C) (SG) (PI)
+                 (PI) (PHI) (PHI) (?D) (?D) (?D) (PI) (PI) (PI)
+                 (?E) (PI) (?E) (?E) (SG) (PI) (PI) (SG) (PI) (PI)
+                 (?F) (?F) (PHI) (PHI) (?F) (PI) (?F) (PI) (?F)
+                 (?F) (SG) (PI) (PI) (PHI) (PHI) (DLTA) (DLTA)
+                 (DLTA) (DLTA) (PI) (PI) (PI) (SG) (PI) (SG) (SG)
+                 (SG)
+ Unable to determine electronic state:  partially filled degenerate orbitals.
+ Alpha  occ. eigenvalues --  -19.26634 -14.45438  -1.25846  -0.70001  -0.54673
+ Alpha  occ. eigenvalues --   -0.52029  -0.49469  -0.22504
+ Alpha virt. eigenvalues --   -0.11555   0.03923   0.07133   0.07853   0.08122
+ Alpha virt. eigenvalues --    0.13598   0.14530   0.14979   0.24079   0.32868
+ Alpha virt. eigenvalues --    0.32979   0.37315   0.45370   0.45804   0.48049
+ Alpha virt. eigenvalues --    0.53208   0.53918   0.56870   0.61176   0.61266
+ Alpha virt. eigenvalues --    0.66870   0.67680   0.67806   0.85721   1.00255
+ Alpha virt. eigenvalues --    1.00325   1.20666   1.23295   1.23541   1.26219
+ Alpha virt. eigenvalues --    1.26246   1.37560   1.37772   1.45494   1.45635
+ Alpha virt. eigenvalues --    1.47617   1.67953   1.71509   1.71523   1.90867
+ Alpha virt. eigenvalues --    1.90878   1.91551   1.91650   2.14242   2.23310
+ Alpha virt. eigenvalues --    2.23551   2.38753   2.39573   2.42023   2.42101
+ Alpha virt. eigenvalues --    2.45727   2.97160   3.31299   3.32229   3.78136
+ Alpha virt. eigenvalues --    4.10390   4.10853   4.42127   4.42195   4.42291
+ Alpha virt. eigenvalues --    4.42547   4.60288   4.62015   4.62436   4.62655
+ Alpha virt. eigenvalues --    4.63106   4.65482   5.10634   5.25133   5.25156
+ Alpha virt. eigenvalues --    5.97219   5.97233   6.28879   6.28984   6.47090
+ Alpha virt. eigenvalues --    6.47292   6.83892   6.84041   6.95548   6.95712
+ Alpha virt. eigenvalues --    6.95717   7.21760  12.51443  14.78014
+  Beta  occ. eigenvalues --  -19.25592 -14.43811  -1.23761  -0.66327  -0.51087
+  Beta  occ. eigenvalues --   -0.47334  -0.47032
+  Beta virt. eigenvalues --   -0.09960  -0.05646   0.04154   0.07622   0.08255
+  Beta virt. eigenvalues --    0.08838   0.13684   0.15094   0.15481   0.24448
+  Beta virt. eigenvalues --    0.33816   0.33820   0.38553   0.45858   0.46723
+  Beta virt. eigenvalues --    0.49018   0.54477   0.56235   0.57622   0.61966
+  Beta virt. eigenvalues --    0.62024   0.68040   0.68767   0.69537   0.86485
+  Beta virt. eigenvalues --    1.00436   1.02062   1.21584   1.26146   1.26233
+  Beta virt. eigenvalues --    1.27764   1.27765   1.37960   1.40053   1.46521
+  Beta virt. eigenvalues --    1.46841   1.49106   1.69006   1.71793   1.73811
+  Beta virt. eigenvalues --    1.91863   1.91863   1.93400   1.93409   2.14843
+  Beta virt. eigenvalues --    2.23827   2.25767   2.40290   2.42983   2.43106
+  Beta virt. eigenvalues --    2.43276   2.47168   2.99380   3.33231   3.36683
+  Beta virt. eigenvalues --    3.79874   4.11525   4.14838   4.45348   4.45499
+  Beta virt. eigenvalues --    4.46783   4.46791   4.61777   4.63689   4.66718
+  Beta virt. eigenvalues --    4.67228   4.67820   4.68450   5.12140   5.25515
+  Beta virt. eigenvalues --    5.28625   5.99547   5.99549   6.30707   6.30714
+  Beta virt. eigenvalues --    6.50591   6.50612   6.84428   6.87420   6.95831
+  Beta virt. eigenvalues --    6.96758   6.98697   7.22931  12.53563  14.79774
+          Condensed to atoms (all electrons):
+               1          2
+     1  N    6.772423   0.113502
+     2  O    0.113502   8.000573
+          Atomic-Atomic Spin Densities.
+               1          2
+     1  N    0.936711  -0.226795
+     2  O   -0.226795   0.516878
+ Mulliken charges and spin densities:
+               1          2
+     1  N    0.114075   0.709916
+     2  O   -0.114075   0.290084
+ Sum of Mulliken charges =   0.00000   1.00000
+ Mulliken charges and spin densities with hydrogens summed into heavy atoms:
+               1          2
+     1  N    0.114075   0.709916
+     2  O   -0.114075   0.290084
+ Electronic spatial extent (au):  <R**2>=             41.3362
+ Charge=              0.0000 electrons
+ Dipole moment (field-independent basis, Debye):
+    X=              0.0000    Y=              0.0000    Z=              0.1355  Tot=              0.1355
+ Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=             -9.6598   YY=            -10.7983   ZZ=            -11.3849
+   XY=              0.0000   XZ=              0.0000   YZ=              0.0000
+ Traceless Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=              0.9546   YY=             -0.1840   ZZ=             -0.7706
+   XY=              0.0000   XZ=              0.0000   YZ=              0.0000
+ Octapole moment (field-independent basis, Debye-Ang**2):
+  XXX=              0.0000  YYY=              0.0000  ZZZ=              2.8171  XYY=              0.0000
+  XXY=              0.0000  XXZ=              0.5022  XZZ=              0.0000  YZZ=              0.0000
+  YYZ=              0.9482  XYZ=              0.0000
+ Hexadecapole moment (field-independent basis, Debye-Ang**3):
+ XXXX=             -7.5565 YYYY=             -9.4601 ZZZZ=            -31.4315 XXXY=              0.0000
+ XXXZ=              0.0000 YYYX=              0.0000 YYYZ=              0.0000 ZZZX=              0.0000
+ ZZZY=              0.0000 XXYY=             -2.8359 XXZZ=             -6.1038 YYZZ=             -7.2997
+ XXYZ=              0.0000 YYXZ=              0.0000 ZZXY=              0.0000
+ N-N= 2.574660273340D+01 E-N=-3.570539116254D+02  KE= 1.291346106443D+02
+ Symmetry A1   KE= 1.181706947382D+02
+ Symmetry A2   KE= 2.992260667143D-35
+ Symmetry B1   KE= 4.185661930193D+00
+ Symmetry B2   KE= 6.778253975900D+00
+                          Isotropic Fermi Contact Couplings
+        Atom                 a.u.       MegaHertz       Gauss      10(-4) cm-1
+     1  N(14)             -0.00242      -0.78351      -0.27958      -0.26135
+     2  O(17)              0.00545      -3.30403      -1.17896      -1.10210
+ --------------------------------------------------------
+       Center         ----  Spin Dipole Couplings  ----
+                      3XX-RR        3YY-RR        3ZZ-RR
+ --------------------------------------------------------
+     1   Atom       -0.945120      1.934515     -0.989395
+     2   Atom       -0.984912      1.826123     -0.841211
+ --------------------------------------------------------
+                        XY            XZ            YZ
+ --------------------------------------------------------
+     1   Atom        0.000000      0.000000      0.000000
+     2   Atom        0.000000      0.000000      0.000000
+ --------------------------------------------------------
+
+
+ ---------------------------------------------------------------------------------
+              Anisotropic Spin Dipole Couplings in Principal Axis System
+ ---------------------------------------------------------------------------------
+
+       Atom             a.u.   MegaHertz   Gauss  10(-4) cm-1        Axes
+
+              Baa    -0.9894   -38.159   -13.616   -12.728  0.0000  0.0000  1.0000
+     1 N(14)  Bbb    -0.9451   -36.451   -13.007   -12.159  1.0000  0.0000  0.0000
+              Bcc     1.9345    74.610    26.623    24.887  0.0000  1.0000  0.0000
+ 
+              Baa    -0.9849    71.268    25.430    23.772  1.0000  0.0000  0.0000
+     2 O(17)  Bbb    -0.8412    60.869    21.720    20.304  0.0000  0.0000  1.0000
+              Bcc     1.8261  -132.137   -47.150   -44.076  0.0000  1.0000  0.0000
+ 
+
+ ---------------------------------------------------------------------------------
+
+ 1|1|UNPC-DESKTOP-T4V2JQ4|SP|UB3PW91|Aug-CC-pVTZ|N1O1(2)|DIMOVA|05-Sep-
+ 2024|0||# nmr=(giao,spinspin) ub3pw91/aug-cc-pvtz geom=connectivity||N
+ MR-NO_B3PW91-AUG-CC-PVTZ||0,2|N,0,0.,0.,-0.61385805|O,0,0.,0.,0.537125
+ 79||Version=IA32W-G09RevD.01|HF=-129.8884824|S2=0.753384|S2-1=0.|S2A=0
+ .750008|RMSD=8.069e-009|Dipole=0.,0.,0.0533194|Quadrupole=0.7096885,-0
+ .1367881,-0.5729004,0.,0.,0.|PG=C*V [C*(N1O1)]||@
+
+
+ TO ERR IS HUMAN - AND TO BLAME IT ON A COMPUTER IS EVEN MORE SO.
+ Job cpu time:       0 days  0 hours  0 minutes 35.0 seconds.
+ File lengths (MBytes):  RWF=     11 Int=      0 D2E=      0 Chk=      1 Scr=      1
+ Normal termination of Gaussian 09 at Thu Sep 05 13:21:10 2024.
